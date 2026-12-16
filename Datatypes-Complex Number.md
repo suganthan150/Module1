@@ -1,4 +1,3 @@
-<img width="547" height="357" alt="image" src="https://github.com/user-attachments/assets/b8d53bea-233b-49b8-9f5c-23cf8a1c64ae" /># 🧮 Datatypes-Complex Number Creation in Python
 
 ## 🎯 Aim
 To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
