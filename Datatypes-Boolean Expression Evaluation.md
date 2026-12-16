@@ -35,3 +35,5 @@ To write a Python program that evaluates and prints the results of boolean and a
 <img width="415" height="287" alt="Screenshot 2026-12-16 163225" src="https://github.com/user-attachments/assets/82397898-d261-4a54-aa06-c76aaa4b257b" />
 
 ## Result
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
+
